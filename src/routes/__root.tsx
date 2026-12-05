@@ -81,22 +81,22 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       {
-        title:
-          "Khalid Carpenter and Woodwork Service Interior Decorator | Khalid Carpenter and Woodwork Service Interior Decorator",
+        title: "Morden Wood Work & Interior | Premium Wood Work & Interior Solutions",
       },
       {
         name: "description",
-        content: "Interior decoration, custom woodwork and home renovation in Laxmi Nagar, Delhi.",
+        content:
+          "Design, Create, Transform — Premium wood work, custom furniture, interior solutions and renovation by Morden Wood Work & Interior.",
       },
-      { name: "author", content: "Khalid Carpenter and Woodwork Service Interior Decorator" },
+      { name: "author", content: "Morden Wood Work & Interior" },
       {
         property: "og:title",
-        content:
-          "Khalid Carpenter and Woodwork Service Interior Decorator | Khalid Carpenter and Woodwork Service Interior Decorator",
+        content: "Morden Wood Work & Interior | Premium Wood Work & Interior Solutions",
       },
       {
         property: "og:description",
-        content: "Interior decoration, custom woodwork and home renovation in Laxmi Nagar, Delhi.",
+        content:
+          "Design, Create, Transform — Premium wood work, custom furniture, interior solutions and renovation by Morden Wood Work & Interior.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

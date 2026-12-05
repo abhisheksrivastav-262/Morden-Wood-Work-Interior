@@ -6,21 +6,20 @@ export const Route = createFileRoute("/services")({
   head: () => ({
     meta: [
       {
-        title:
-          "Interior, Carpentry & Renovation Services | Khalid Carpenter and Woodwork Service Interior Decorator",
+        title: "Interior, Carpentry & Renovation Services | Morden Wood Work & Interior",
       },
       {
         name: "description",
         content:
-          "Explore custom woodwork, carpentry, modular furniture, interior decoration, false ceilings and renovation services in Laxmi Nagar, Delhi.",
+          "Explore custom woodwork, carpentry, modular furniture, interior decoration, false ceilings and renovation services by Morden Wood Work & Interior.",
       },
       {
         property: "og:title",
-        content: "Services | Khalid Carpenter and Woodwork Service Interior Decorator",
+        content: "Services | Morden Wood Work & Interior",
       },
       {
         property: "og:description",
-        content: "Carpentry, interior design and home renovation services in Delhi.",
+        content: "Carpentry, interior design and home renovation services.",
       },
     ],
   }),
@@ -51,8 +50,8 @@ function ServicesPage() {
       >
         <p className="max-w-3xl text-base leading-8 text-muted-foreground">
           Discuss related work together—from furniture and carpentry to painting, POP, civil work
-          and maintenance. Md. Khalid can help shape a practical scope and connect the right
-          services for your project.
+          and maintenance. Our team can help shape a practical scope and connect the right services
+          for your project.
         </p>
       </ContentSection>
       <ContactCta title="Which service can we help with?" />

@@ -6,17 +6,16 @@ export const Route = createFileRoute("/services/interior-design")({
   head: () => ({
     meta: [
       {
-        title:
-          "Interior Design & Decoration in Delhi | Khalid Carpenter and Woodwork Service Interior Decorator",
+        title: "Interior Design & Decoration | Morden Wood Work & Interior",
       },
       {
         name: "description",
         content:
-          "Residential interiors, modular kitchens, bedrooms, lighting and furniture arrangements by Khalid Carpenter and Woodwork Service Interior Decorator in Delhi.",
+          "Residential interiors, modular kitchens, bedrooms, lighting and furniture arrangements by Morden Wood Work & Interior.",
       },
       {
         property: "og:title",
-        content: "Interior Design | Khalid Carpenter and Woodwork Service Interior Decorator",
+        content: "Interior Design | Morden Wood Work & Interior",
       },
       {
         property: "og:description",

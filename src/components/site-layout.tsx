@@ -38,23 +38,23 @@ export function SiteLayout() {
         <SiteFooter />
       </div>
       <a
-        href={createWhatsAppUrl("Hello Md. Khalid, I would like to enquire about your services.")}
+        href={createWhatsAppUrl("Hello Morden Wood Work & Interior, I would like to enquire about your services.")}
         target="_blank"
         rel="noreferrer"
-        aria-label="Chat with Khalid Carpenter and Woodwork Service Interior Decorator on WhatsApp"
+        aria-label="Chat with Morden Wood Work & Interior on WhatsApp"
         className="floating-whatsapp fixed bottom-20 right-4 z-[60] grid size-14 place-items-center rounded-full border border-gold bg-ink text-gold shadow-xl transition-[transform,opacity] hover:scale-105 sm:bottom-5"
       >
         <MessageCircle aria-hidden="true" className="size-6" />
       </a>
       <div className="fixed inset-x-0 bottom-0 z-[70] grid grid-cols-2 gap-2 border-t border-white/10 bg-ink p-2 sm:hidden">
         <a
-          href="tel:9212461719"
+          href="tel:7977788951"
           className="flex min-h-11 items-center justify-center gap-2 bg-primary text-xs font-bold tracking-wide text-primary-foreground"
         >
           <Phone aria-hidden="true" className="size-4" /> CALL NOW
         </a>
         <a
-          href={createWhatsAppUrl("Hello Md. Khalid, I would like to enquire about your services.")}
+          href={createWhatsAppUrl("Hello Morden Wood Work & Interior, I would like to enquire about your services.")}
           target="_blank"
           rel="noreferrer"
           className="flex min-h-11 items-center justify-center gap-2 border border-gold text-xs font-bold tracking-wide text-gold"
@@ -71,17 +71,17 @@ function Brand() {
     <Link
       to="/"
       className="group flex min-w-0 shrink-0 items-center gap-2 sm:gap-3"
-      aria-label="Khalid Carpenter and Woodwork Service home"
+      aria-label="Morden Wood Work & Interior home"
     >
       <span className="grid size-9 shrink-0 place-items-center border border-gold/80 font-display text-xl leading-none text-gold sm:size-10">
-        K
+        M
       </span>
       <span className="flex min-w-0 flex-col leading-none">
         <span className="mb-1 text-[0.48rem] font-bold tracking-[0.22em] text-gold sm:text-[0.54rem]">
-          TIP TOP INTERIOR
+          DESIGN · CREATE · TRANSFORM
         </span>
         <span className="whitespace-nowrap font-display text-[clamp(0.55rem,2.35vw,0.72rem)] font-semibold tracking-[0.01em] text-background sm:text-sm sm:tracking-[0.02em] lg:text-base">
-          Khalid Carpenter &amp; Woodwork Service
+          Morden Wood Work &amp; Interior
         </span>
       </span>
     </Link>
@@ -93,8 +93,14 @@ function SiteHeader() {
   return (
     <header className="sticky top-0 z-50 bg-ink text-background shadow-lg">
       <div className="hidden border-b border-background/10 sm:block">
-        <div className="site-container flex h-8 items-center justify-end text-xs tracking-[0.08em] text-background/75">
-          <span className="hidden sm:inline">LAXMI NAGAR · DELHI</span>
+        <div className="site-container flex h-8 items-center justify-end gap-4 text-xs tracking-[0.08em] text-background/75">
+          <a href="tel:7977788951" className="hover:text-gold">
+            7977788951
+          </a>
+          <span aria-hidden="true">·</span>
+          <a href="tel:9653128416" className="hover:text-gold">
+            9653128416
+          </a>
         </div>
       </div>
       <div className="site-container relative flex min-h-[4.5rem] items-center justify-between gap-4">
@@ -134,7 +140,7 @@ function SiteHeader() {
         <div className="flex items-center gap-3">
           <a
             href={createWhatsAppUrl(
-              "Hello Md. Khalid, I would like to enquire about your services.",
+              "Hello Morden Wood Work & Interior, I would like to enquire about your services.",
             )}
             target="_blank"
             rel="noreferrer"
@@ -172,10 +178,10 @@ function SiteHeader() {
             )}
             <a
               className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-gold"
-              href="tel:9212461719"
+              href="tel:7977788951"
             >
               <Phone aria-hidden="true" className="size-4" />
-              Call 9212461719
+              Call 7977788951
             </a>
           </nav>
         )}
@@ -191,9 +197,9 @@ function SiteFooter() {
         <div>
           <Brand />
           <p className="mt-5 max-w-sm text-xs leading-6 text-background/65">
-            Khalid Carpenter and Woodwork Service Interior Decorator
+            Morden Wood Work &amp; Interior
             <br />
-            Interior Decoration | Woodwork | Carpentry | Renovation
+            Premium Wood Work &amp; Interior Solutions for a Modern Lifestyle
           </p>
         </div>
         <div>
@@ -215,16 +221,19 @@ function SiteFooter() {
         </div>
         <div>
           <p className="mb-4 text-xs font-bold tracking-[0.16em] text-gold">CONTACT</p>
-          <a className="block text-sm text-background/75 hover:text-gold" href="tel:9212461719">
-            9212461719
+          <a className="block text-sm text-background/75 hover:text-gold" href="tel:7977788951">
+            7977788951
           </a>
-          <p className="mt-3 max-w-xs text-xs leading-5 text-background/60">
-            Krishna Kunj, Laxmi Nagar, Delhi – 110092
-          </p>
+          <a
+            className="mt-1.5 block text-sm text-background/75 hover:text-gold"
+            href="tel:9653128416"
+          >
+            9653128416
+          </a>
           <a
             className="mt-3 inline-flex items-center gap-2 text-sm font-semibold text-gold"
             href={createWhatsAppUrl(
-              "Hello Md. Khalid, I would like to enquire about your services.",
+              "Hello Morden Wood Work & Interior, I would like to enquire about your services.",
             )}
             target="_blank"
             rel="noreferrer"
@@ -235,10 +244,8 @@ function SiteFooter() {
       </div>
       <div className="border-t border-background/15">
         <div className="site-container flex flex-col gap-2 py-4 text-xs text-background/50 sm:flex-row sm:items-center sm:justify-between">
-          <span>
-            © 2026 Khalid Carpenter and Woodwork Service Interior Decorator. All rights reserved.
-          </span>
-          <span>Laxmi Nagar, Delhi – 110092, India</span>
+          <span>© 2026 Morden Wood Work &amp; Interior. All rights reserved.</span>
+          <span>Design · Create · Transform</span>
         </div>
       </div>
     </footer>
@@ -315,7 +322,7 @@ export function PageHero({
 
 export function ContactCta({
   title = "Let’s talk about your space",
-  text = "Tell us what you have in mind and speak with Md. Khalid about the next step.",
+  text = "Tell us what you have in mind and speak with our team about the next step.",
 }: {
   title?: string;
   text?: string;
@@ -325,7 +332,7 @@ export function ContactCta({
       <div className="site-container flex flex-col gap-6 py-12 md:flex-row md:items-center md:justify-between md:py-20">
         <div>
           <p className="mb-2 text-xs font-bold tracking-[0.2em] text-gold">
-            KHALID CARPENTER &amp; WOODWORK SERVICE
+            MORDEN WOOD WORK &amp; INTERIOR
           </p>
           <h2 className="font-display text-[clamp(1.625rem,3vw,2.625rem)] font-medium md:text-[2.625rem]">
             {title}
@@ -334,13 +341,13 @@ export function ContactCta({
         </div>
         <div className="flex flex-wrap gap-3">
           <a
-            href="tel:9212461719"
+            href="tel:7977788951"
             className="inline-flex min-h-12 items-center justify-center gap-2 bg-primary px-5 text-xs font-bold tracking-wide text-primary-foreground"
           >
             <Phone aria-hidden="true" className="size-4" /> CALL NOW
           </a>
           <a
-            href={createWhatsAppUrl("Hello Md. Khalid, I would like to discuss a project.")}
+            href={createWhatsAppUrl("Hello Morden Wood Work & Interior, I would like to discuss a project.")}
             target="_blank"
             rel="noreferrer"
             className="inline-flex min-h-12 items-center justify-center gap-2 border border-gold px-5 text-xs font-bold tracking-wide text-gold"

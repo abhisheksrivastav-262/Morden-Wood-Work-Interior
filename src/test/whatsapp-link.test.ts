@@ -4,8 +4,8 @@ import { createEnquiryMessage, createWhatsAppUrl } from "@/lib/contact";
 
 describe("WhatsApp contact link", () => {
   it("opens the provided WhatsApp number with a prepared message", () => {
-    expect(createWhatsAppUrl("Hello, Md. Khalid")).toBe(
-      "https://wa.me/919212461719?text=Hello%2C%20Md.%20Khalid",
+    expect(createWhatsAppUrl("Hello, Morden Wood Work & Interior")).toBe(
+      "https://wa.me/917977788951?text=Hello%2C%20Morden%20Wood%20Work%20%26%20Interior",
     );
   });
 });
@@ -22,7 +22,7 @@ describe("enquiry WhatsApp message", () => {
 
     expect(message).toBe(
       [
-        "Hello Khalid Carpenter and Woodwork Service Interior Decorator,",
+        "Hello Morden Wood Work & Interior,",
         "",
         "I would like to enquire about your services.",
         "",
@@ -37,7 +37,7 @@ describe("enquiry WhatsApp message", () => {
         "Thank you.",
       ].join("\n"),
     );
-    expect(createWhatsAppUrl(message)).toContain("https://wa.me/919212461719?text=");
+    expect(createWhatsAppUrl(message)).toContain("https://wa.me/917977788951?text=");
   });
 
   it("marks an omitted property type as not specified", () => {

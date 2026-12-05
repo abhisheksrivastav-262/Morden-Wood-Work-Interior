@@ -6,22 +6,20 @@ export const Route = createFileRoute("/services/renovation")({
   head: () => ({
     meta: [
       {
-        title:
-          "Home Renovation & Maintenance in Delhi | Khalid Carpenter and Woodwork Service Interior Decorator",
+        title: "Home Renovation & Maintenance | Morden Wood Work & Interior",
       },
       {
         name: "description",
         content:
-          "Home renovation, house painting work, POP work, civil work, false ceilings, repairs and house maintenance in Laxmi Nagar, Delhi.",
+          "Home renovation, house painting work, POP work, civil work, false ceilings, repairs and house maintenance by Morden Wood Work & Interior.",
       },
       {
         property: "og:title",
-        content:
-          "Renovation & Maintenance | Khalid Carpenter and Woodwork Service Interior Decorator",
+        content: "Renovation & Maintenance | Morden Wood Work & Interior",
       },
       {
         property: "og:description",
-        content: "Practical home repairs, renovation, painting and finishing services in Delhi.",
+        content: "Practical home repairs, renovation, painting and finishing services.",
       },
     ],
   }),

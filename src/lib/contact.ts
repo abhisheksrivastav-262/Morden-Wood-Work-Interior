@@ -1,4 +1,7 @@
-export const WHATSAPP_NUMBER = "919212461719";
+export const BUSINESS_NAME = "Morden Wood Work & Interior";
+export const PRIMARY_PHONE = "7977788951";
+export const SECONDARY_PHONE = "9653128416";
+export const WHATSAPP_NUMBER = "917977788951";
 
 export function createWhatsAppUrl(message: string): string {
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
@@ -20,7 +23,7 @@ export function createEnquiryMessage({
   message,
 }: EnquiryDetails): string {
   return [
-    "Hello Khalid Carpenter and Woodwork Service Interior Decorator,",
+    `Hello ${BUSINESS_NAME},`,
     "",
     "I would like to enquire about your services.",
     "",

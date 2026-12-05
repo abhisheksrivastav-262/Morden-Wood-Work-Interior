@@ -6,21 +6,20 @@ export const Route = createFileRoute("/services/woodwork")({
   head: () => ({
     meta: [
       {
-        title:
-          "Woodwork & Carpentry in Delhi | Khalid Carpenter and Woodwork Service Interior Decorator",
+        title: "Woodwork & Carpentry | Morden Wood Work & Interior",
       },
       {
         name: "description",
         content:
-          "Made-to-measure furniture, wardrobes, doors, cabinets, partitions, repairs and professional wood finishing by Khalid Carpenter and Woodwork Service Interior Decorator.",
+          "Made-to-measure furniture, wardrobes, doors, cabinets, partitions, repairs and professional wood finishing by Morden Wood Work & Interior.",
       },
       {
         property: "og:title",
-        content: "Woodwork & Carpentry | Khalid Carpenter and Woodwork Service Interior Decorator",
+        content: "Woodwork & Carpentry | Morden Wood Work & Interior",
       },
       {
         property: "og:description",
-        content: "Custom carpentry and timber finishes for homes in Delhi.",
+        content: "Custom carpentry and timber finishes for homes.",
       },
     ],
   }),

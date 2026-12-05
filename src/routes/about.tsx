@@ -7,21 +7,21 @@ export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
       {
-        title: "About Khalid Carpenter and Woodwork Service Interior Decorator | Md. Khalid, Delhi",
+        title: "About Morden Wood Work & Interior",
       },
       {
         name: "description",
         content:
-          "Meet Md. Khalid and learn about the careful carpentry, interior work and customer-first approach behind Khalid Carpenter and Woodwork Service Interior Decorator in Delhi.",
+          "Learn about the careful carpentry, interior work and customer-first approach behind Morden Wood Work & Interior.",
       },
       {
         property: "og:title",
-        content: "About Khalid Carpenter and Woodwork Service Interior Decorator",
+        content: "About Morden Wood Work & Interior",
       },
       {
         property: "og:description",
         content:
-          "Thoughtful craftsmanship and dependable service from Md. Khalid in Laxmi Nagar, Delhi.",
+          "Thoughtful craftsmanship and dependable service from Morden Wood Work & Interior.",
       },
     ],
   }),
@@ -32,9 +32,9 @@ function AboutPage() {
   return (
     <main className="min-h-screen bg-background text-foreground">
       <HeroPage
-        eyebrow="ABOUT Khalid Carpenter and Woodwork Service Interior Decorator"
+        eyebrow="ABOUT Morden Wood Work & Interior"
         title="Good work begins with listening."
-        description="Khalid Carpenter and Woodwork Service Interior Decorator brings practical craftsmanship and considered interior solutions to homes and commercial spaces across Delhi."
+        description="Morden Wood Work & Interior brings practical craftsmanship and considered interior solutions to homes and commercial spaces."
         image={customWardrobe.url}
         imageAlt="Fitted walnut wardrobe with carefully aligned cabinet fronts"
         breadcrumb={[{ label: "About" }]}
@@ -43,21 +43,20 @@ function AboutPage() {
         <div className="grid gap-10 md:grid-cols-[1fr_0.8fr] md:items-center">
           <div>
             <p className="text-base leading-8 text-muted-foreground">
-              Khalid Carpenter and Woodwork Service Interior Decorator is the home interior and
-              woodwork service led by Md. Khalid. From a custom cabinet to renovation and finishing
-              work, each enquiry starts with understanding how the space is used and what the
-              customer needs.
+              Morden Wood Work &amp; Interior is a home interior and woodwork service. From a custom
+              cabinet to renovation and finishing work, each enquiry starts with understanding how
+              the space is used and what the customer needs.
             </p>
             <p className="mt-4 text-base leading-8 text-muted-foreground">
               The work is built around clear communication, considered material choices, neat
-              finishing and respect for the home. Md. Khalid offers clear communication from the
+              finishing and respect for the home. Our team offers clear communication from the
               first discussion through the completed work.
             </p>
             <a
               href="/contact"
               className="mt-7 inline-flex items-center gap-2 border-b border-gold-strong pb-2 text-sm font-bold"
             >
-              SPEAK WITH MD. KHALID <ArrowRight aria-hidden="true" className="size-4" />
+              SPEAK WITH OUR TEAM <ArrowRight aria-hidden="true" className="size-4" />
             </a>
           </div>
           <img

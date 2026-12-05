@@ -6,20 +6,20 @@ export const Route = createFileRoute("/reviews")({
   head: () => ({
     meta: [
       {
-        title: "Customer Reviews | Khalid Carpenter and Woodwork Service Interior Decorator, Delhi",
+        title: "Customer Reviews | Morden Wood Work & Interior",
       },
       {
         name: "description",
         content:
-          "Read the supplied customer review excerpts for Khalid Carpenter and Woodwork Service Interior Decorator. Rated 4.9 out of 5 from 15 Google reviews.",
+          "Read customer review excerpts for Morden Wood Work & Interior. Rated 4.9 out of 5 from 15 Google reviews.",
       },
       {
         property: "og:title",
-        content: "Customer Reviews | Khalid Carpenter and Woodwork Service Interior Decorator",
+        content: "Customer Reviews | Morden Wood Work & Interior",
       },
       {
         property: "og:description",
-        content: "Customer feedback for carpentry and interior work in Delhi.",
+        content: "Customer feedback for carpentry and interior work.",
       },
     ],
   }),

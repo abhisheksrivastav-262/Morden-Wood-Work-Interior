@@ -25,7 +25,7 @@ describe("EnquiryForm", () => {
     fireEvent.submit(screen.getByRole("form", { name: "Send an enquiry" }));
 
     const destination = openWhatsApp.mock.calls[0]?.[0];
-    expect(destination).toContain("https://wa.me/919212461719?text=");
+    expect(destination).toContain("https://wa.me/917977788951?text=");
     const message = new URL(destination as string).searchParams.get("text");
     expect(message).toContain("Name: Asha Sharma");
     expect(message).toContain("Customer Mobile: 9876543210");

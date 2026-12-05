@@ -18,7 +18,6 @@ import {
   Building2,
   Hammer,
   Home,
-  MapPin,
   Paintbrush,
   PanelTop,
   Phone,
@@ -153,34 +152,25 @@ const reviews = [
   "He is sincere and honest. My wooden work is completed within time.",
 ];
 
-const mainAddress = "J-3/137, J Extension, Krishna Kunj, Laxmi Nagar, Delhi – 110092, India.";
-const visitingAddress = "J3/149, Extension, Kishan Kunj, Laxmi Nagar, Delhi – 110092.";
-const mapEmbedUrl =
-  "https://maps.google.com/maps?q=J-3%2F137%2C%20J%20Extension%2C%20Krishna%20Kunj%2C%20Laxmi%20Nagar%2C%20Delhi%20110092&output=embed";
-const mapDirectionsUrl =
-  "https://www.google.com/maps/search/?api=1&query=J-3%2F137%2C%20J%20Extension%2C%20Krishna%20Kunj%2C%20Laxmi%20Nagar%2C%20Delhi%20110092";
-
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       {
-        title:
-          "Khalid Carpenter and Woodwork Service Interior Decorator | Khalid Carpenter and Woodwork Service Interior Decorator, Delhi",
+        title: "Morden Wood Work & Interior | Premium Wood Work & Interior Solutions",
       },
       {
         name: "description",
         content:
-          "Expert carpentry, custom furniture, interior decoration and home renovation by Khalid Carpenter and Woodwork Service Interior Decorator in Laxmi Nagar, Delhi.",
+          "Design, Create, Transform — Premium wood work, custom furniture, interior solutions and home renovation by Morden Wood Work & Interior.",
       },
       {
         property: "og:title",
-        content:
-          "Khalid Carpenter and Woodwork Service Interior Decorator | Khalid Carpenter and Woodwork Service Interior Decorator, Delhi",
+        content: "Morden Wood Work & Interior | Premium Wood Work & Interior Solutions",
       },
       {
         property: "og:description",
         content:
-          "Expert carpentry, custom furniture, interior decoration and home renovation in Laxmi Nagar, Delhi.",
+          "Design, Create, Transform — Premium wood work, custom furniture, interior solutions and home renovation by Morden Wood Work & Interior.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -191,17 +181,9 @@ export const Route = createFileRoute("/")({
         children: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "HomeAndConstructionBusiness",
-          name: "Khalid Carpenter and Woodwork Service Interior Decorator",
-          alternateName: "Khalid Carpenter and Woodwork Service Interior Decorator",
-          url: "https://tiptopinteriors.online",
-          telephone: "+919212461719",
-          address: {
-            "@type": "PostalAddress",
-            streetAddress: "J-3/137, J Extension, Krishna Kunj, Laxmi Nagar",
-            addressLocality: "Delhi",
-            postalCode: "110092",
-            addressCountry: "IN",
-          },
+          name: "Morden Wood Work & Interior",
+          alternateName: "Morden Wood Work",
+          telephone: "+917977788951",
           aggregateRating: {
             "@type": "AggregateRating",
             ratingValue: "4.9",
@@ -289,7 +271,7 @@ function HomePage() {
                 >
                   <a
                     href={createWhatsAppUrl(
-                      "Hello Md. Khalid, I would like to discuss an interior or woodwork project.",
+                      "Hello Morden Wood Work & Interior, I would like to discuss an interior or woodwork project.",
                     )}
                     target="_blank"
                     rel="noreferrer"
@@ -301,14 +283,15 @@ function HomePage() {
                   asChild
                   className="h-12 w-full rounded-none border border-gold/70 bg-transparent px-6 text-xs font-bold tracking-[0.1em] text-gold hover:bg-gold/10 sm:w-auto"
                 >
-                  <a href="tel:9212461719">CALL NOW · 9212461719</a>
+                  <a href="tel:7977788951">CALL NOW · 7977788951</a>
                 </Button>
               </div>
               <div className="mt-7 hidden flex-wrap items-center gap-x-8 gap-y-3 sm:flex border-t border-background/20 pt-5 text-xs tracking-[0.08em] text-background/70">
                 <span className="inline-flex items-center gap-2">
-                  <MapPin aria-hidden="true" className="size-4 text-gold" /> LAXMI NAGAR, DELHI
+                  <Sparkles aria-hidden="true" className="size-4 text-gold" /> DESIGN · CREATE ·
+                  TRANSFORM
                 </span>
-                <span>CRAFTED FOR EVERYDAY LIVING</span>
+                <span>PREMIUM WOOD WORK &amp; INTERIOR SOLUTIONS</span>
               </div>
             </div>
           </div>
@@ -342,23 +325,30 @@ function HomePage() {
                       CALL OR WHATSAPP
                     </p>
                     <a
-                      href="tel:9212461719"
+                      href="tel:7977788951"
                       className="mt-1 inline-block text-sm font-bold text-foreground hover:text-gold-strong"
                     >
-                      9212461719
+                      7977788951
+                    </a>
+                    <span className="mx-2 text-muted-foreground">/</span>
+                    <a
+                      href="tel:9653128416"
+                      className="mt-1 inline-block text-sm font-bold text-foreground hover:text-gold-strong"
+                    >
+                      9653128416
                     </a>
                   </div>
                 </div>
                 <div className="flex items-center gap-3 border-t border-border pt-4">
                   <span className="grid size-10 shrink-0 place-items-center border border-gold/50 text-gold-strong">
-                    <MapPin aria-hidden="true" className="size-4" />
+                    <Sparkles aria-hidden="true" className="size-4" />
                   </span>
                   <div>
                     <p className="text-xs font-bold tracking-wide text-muted-foreground">
-                      SERVING DELHI
+                      WHY CHOOSE US
                     </p>
                     <p className="mt-1 text-sm font-bold text-foreground">
-                      Laxmi Nagar &amp; nearby areas
+                      Modern Designs · Timely Delivery · Affordable Price
                     </p>
                   </div>
                 </div>
@@ -383,11 +373,11 @@ function HomePage() {
                 loading="lazy"
               />
               <div className="absolute bottom-0 left-0 flex items-center gap-3 bg-ink px-5 py-4 text-background">
-                <span className="font-display text-3xl text-gold">T</span>
+                <span className="font-display text-3xl text-gold">M</span>
                 <span className="text-xs font-semibold leading-5 tracking-[0.14em]">
-                  KHALID CARPENTER & WOODWORK SERVICE
+                  MORDEN WOOD WORK &amp; INTERIOR
                   <br />
-                  INTERIOR DECORATOR
+                  DESIGN · CREATE · TRANSFORM
                 </span>
               </div>
             </div>
@@ -396,17 +386,16 @@ function HomePage() {
                 ABOUT THE CRAFT
               </p>
               <h2 className="font-display text-5xl font-medium leading-[1.02] text-foreground md:text-6xl">
-                About Khalid Carpenter and Woodwork Service Interior Decorator
+                About Morden Wood Work &amp; Interior
               </h2>
               <p className="mt-6 text-base leading-7 text-muted-foreground">
-                Khalid Carpenter and Woodwork Service Interior Decorator brings together skilled
-                carpentry, custom woodwork, interior decoration, painting and dependable home
-                renovation in Delhi. Every project is approached with care for the finish, clear
-                communication and respect for your home.
+                Morden Wood Work &amp; Interior brings together skilled carpentry, custom woodwork,
+                interior decoration, painting and dependable home renovation. Every project is
+                approached with care for the finish, clear communication and respect for your home.
               </p>
               <p className="mt-4 text-base leading-7 text-muted-foreground">
                 Whether you need a thoughtful room refresh, a fitted piece made for your space or
-                help with maintenance, Md. Khalid is ready to discuss your needs.
+                help with maintenance, our team is ready to discuss your needs.
               </p>
               <a
                 className="mt-8 inline-flex items-center gap-3 border-b border-gold-strong pb-2 text-sm font-bold text-foreground transition-colors hover:text-gold-strong"
@@ -591,7 +580,7 @@ function HomePage() {
           <div className="site-container">
             <div className="mb-10 max-w-2xl">
               <p className="mb-3 text-xs font-bold tracking-[0.2em] text-gold">
-                WHY Khalid Carpenter and Woodwork Service Interior Decorator
+                WHY Morden Wood Work &amp; Interior
               </p>
               <h2 className="font-display text-4xl font-medium leading-tight text-background">
                 Craftsmanship you can feel at home
@@ -613,7 +602,7 @@ function HomePage() {
                 ],
                 [
                   "One clear point of contact",
-                  "Speak directly with Md. Khalid and keep the conversation straightforward.",
+                  "Speak directly with our team and keep the conversation straightforward.",
                 ],
                 [
                   "Care beyond installation",
@@ -724,17 +713,18 @@ function HomePage() {
             <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
               <div>
                 <p className="font-display text-3xl font-semibold text-foreground">
-                  Khalid Carpenter and Woodwork Service Interior Decorator
+                  Morden Wood Work &amp; Interior
                 </p>
                 <p className="mt-2 text-sm text-muted-foreground">
-                  Contact Md. Khalid for carpentry, interiors and renovation enquiries.
+                  Contact Morden Wood Work &amp; Interior for carpentry, interiors and renovation
+                  enquiries.
                 </p>
                 <div className="mt-7 flex flex-wrap gap-3">
                   <Button
                     asChild
                     className="h-11 rounded-none bg-primary px-5 text-xs font-bold tracking-[0.08em] text-primary-foreground hover:bg-primary/90"
                   >
-                    <a href="tel:9212461719">
+                    <a href="tel:7977788951">
                       <Phone aria-hidden="true" /> CALL NOW
                     </a>
                   </Button>
@@ -744,7 +734,7 @@ function HomePage() {
                   >
                     <a
                       href={createWhatsAppUrl(
-                        "Hello Md. Khalid, I would like to discuss a project.",
+                        "Hello Morden Wood Work & Interior, I would like to discuss a project.",
                       )}
                       target="_blank"
                       rel="noreferrer"
@@ -756,40 +746,26 @@ function HomePage() {
                 <div className="mt-8 grid gap-5 border-t border-border pt-7 sm:grid-cols-2">
                   <div>
                     <p className="mb-2 text-xs font-bold tracking-[0.16em] text-gold-strong">
-                      PHONE
+                      PRIMARY PHONE
                     </p>
                     <a
                       className="block text-sm font-semibold text-foreground hover:text-gold-strong"
-                      href="tel:9212461719"
+                      href="tel:7977788951"
                     >
-                      9212461719
+                      7977788951
                     </a>
                   </div>
                   <div>
                     <p className="mb-2 text-xs font-bold tracking-[0.16em] text-gold-strong">
-                      WEBSITE
+                      ALTERNATE PHONE
                     </p>
                     <a
-                      className="flex items-center gap-1 text-sm font-semibold text-foreground hover:text-gold-strong"
-                      href="https://tiptopinteriors.online"
-                      target="_blank"
-                      rel="noreferrer"
+                      className="block text-sm font-semibold text-foreground hover:text-gold-strong"
+                      href="tel:9653128416"
                     >
-                      tiptopinteriors.online <ArrowUpRight aria-hidden="true" className="size-3" />
+                      9653128416
                     </a>
                   </div>
-                </div>
-                <div className="mt-7 border-t border-border pt-6">
-                  <p className="mb-2 flex items-center gap-2 text-xs font-bold tracking-[0.16em] text-gold-strong">
-                    <MapPin aria-hidden="true" className="size-4" /> ADDRESS NO. 1
-                  </p>
-                  <p className="max-w-md text-sm leading-6 text-muted-foreground">{mainAddress}</p>
-                  <p className="mt-4 text-xs font-bold tracking-[0.16em] text-gold-strong">
-                    ADDRESS NO. 2
-                  </p>
-                  <p className="mt-1 max-w-md text-sm leading-6 text-muted-foreground">
-                    {visitingAddress}
-                  </p>
                 </div>
               </div>
 
@@ -799,17 +775,19 @@ function HomePage() {
                   Ready to discuss your space?
                 </h3>
                 <p className="mt-3 text-sm leading-6 text-muted-foreground">
-                  Call Md. Khalid or send a WhatsApp message to talk through what you have in mind.
+                  Call us or send a WhatsApp message to talk through what you have in mind.
                 </p>
                 <div className="mt-6 flex flex-wrap gap-3">
                   <a
-                    href="tel:9212461719"
+                    href="tel:7977788951"
                     className="inline-flex min-h-12 items-center justify-center gap-2 bg-primary px-5 text-xs font-bold tracking-wide text-primary-foreground"
                   >
                     <Phone aria-hidden="true" className="size-4" /> CALL NOW
                   </a>
                   <a
-                    href={createWhatsAppUrl("Hello Md. Khalid, I would like to discuss a project.")}
+                    href={createWhatsAppUrl(
+                      "Hello Morden Wood Work & Interior, I would like to discuss a project.",
+                    )}
                     target="_blank"
                     rel="noreferrer"
                     className="inline-flex min-h-12 items-center justify-center gap-2 border border-foreground/30 px-5 text-xs font-bold tracking-wide text-foreground"
@@ -824,37 +802,6 @@ function HomePage() {
                   </a>
                 </div>
               </aside>
-            </div>
-
-            <div className="mt-12 grid overflow-hidden border border-border bg-background md:grid-cols-[1.1fr_0.9fr]">
-              <div className="min-h-72 bg-secondary">
-                <iframe
-                  className="size-full min-h-72 border-0"
-                  src={mapEmbedUrl}
-                  title="Map to Khalid Carpenter and Woodwork Service Interior Decorator in Laxmi Nagar, Delhi"
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                />
-              </div>
-              <div className="flex flex-col justify-center p-7 sm:p-10">
-                <p className="mb-3 text-xs font-bold tracking-[0.18em] text-gold-strong">
-                  FIND US IN DELHI
-                </p>
-                <p className="font-display text-3xl font-semibold leading-snug text-foreground">
-                  J-3/137, J Extension,
-                  <br />
-                  Krishna Kunj, Laxmi Nagar
-                </p>
-                <p className="mt-3 text-sm text-muted-foreground">Delhi – 110092, India</p>
-                <a
-                  className="mt-6 inline-flex w-fit items-center gap-2 border-b border-gold-strong pb-2 text-xs font-bold tracking-[0.1em] text-foreground hover:text-gold-strong"
-                  href={mapDirectionsUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  GET DIRECTIONS <ArrowUpRight aria-hidden="true" className="size-4" />
-                </a>
-              </div>
             </div>
           </div>
         </section>

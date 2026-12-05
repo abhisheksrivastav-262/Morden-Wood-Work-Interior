@@ -6,8 +6,7 @@ export const Route = createFileRoute("/projects")({
   head: () => ({
     meta: [
       {
-        title:
-          "Interior & Woodwork Gallery | Khalid Carpenter and Woodwork Service Interior Decorator",
+        title: "Interior & Woodwork Gallery | Morden Wood Work & Interior",
       },
       {
         name: "description",
@@ -16,7 +15,7 @@ export const Route = createFileRoute("/projects")({
       },
       {
         property: "og:title",
-        content: "Project Gallery | Khalid Carpenter and Woodwork Service Interior Decorator",
+        content: "Project Gallery | Morden Wood Work & Interior",
       },
       { property: "og:description", content: "Interior, carpentry and renovation inspiration." },
     ],
