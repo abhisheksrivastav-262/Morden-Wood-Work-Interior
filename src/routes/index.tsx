@@ -544,19 +544,19 @@ function HomePage() {
               <div>
                 <p className="mb-3 text-xs font-bold tracking-[0.2em] text-gold-strong">FROM OUR WORKSHOP</p>
                 <h2 id="home-video-heading" className="font-display text-[clamp(1.75rem,3.2vw,2.625rem)] font-medium leading-tight text-foreground md:text-[2.625rem]">Watch our work in motion</h2>
-                <p className="mt-3 max-w-2xl text-sm leading-6 text-muted-foreground">Swipe to browse our videos. Tap play to watch with the original audio.</p>
+                <p className="mt-3 max-w-2xl text-sm leading-6 text-muted-foreground">Watch all four project videos below. Tap play to hear the original audio.</p>
               </div>
               <a href="/projects" className="inline-flex min-h-11 items-center gap-2 text-sm font-bold text-foreground hover:text-gold-strong">VIEW ALL PROJECTS <ArrowRight aria-hidden="true" className="size-4" /></a>
             </div>
-            <div className="-mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto overscroll-x-contain px-4 pb-5 sm:mx-0 sm:px-0" aria-label="Scrollable project videos">
+            <div className="mx-auto grid max-w-5xl grid-cols-1 gap-5 sm:gap-6 md:grid-cols-2" aria-label="Project videos">
               {[
                 { src: "/videos/business-project-1.mp4", title: "Woodwork project video 1" },
                 { src: "/videos/business-project-2.mp4", title: "Woodwork project video 2" },
                 { src: "/videos/business-project-3.mp4", title: "Woodwork project video 3" },
                 { src: "/videos/business-project-4.mp4", title: "Woodwork project video 4" },
               ].map((video, index) => (
-                <article key={video.src} className="w-[min(84vw,26rem)] shrink-0 snap-start overflow-hidden border border-border bg-card sm:w-[min(48vw,30rem)] lg:w-[calc((100%-2rem)/3)]">
-                  <video className="aspect-video w-full bg-ink object-contain" controls playsInline preload="metadata" aria-label={video.title}>
+              <article key={video.src} className="overflow-hidden border border-border bg-card shadow-sm">
+                  <video className="mx-auto aspect-[9/16] w-full max-w-[28rem] bg-ink object-contain" controls playsInline preload="metadata" aria-label={video.title}>
                     <source src={video.src} type="video/mp4" />
                     Your browser does not support video playback.
                   </video>
