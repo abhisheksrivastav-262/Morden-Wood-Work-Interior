@@ -24,6 +24,12 @@ export const Route = createFileRoute("/projects")({
 });
 
 function ProjectsPage() {
+  const videos = [
+    { src: "/videos/business-project-1.mp4", title: "Woodwork project video 1" },
+    { src: "/videos/business-project-2.mp4", title: "Woodwork project video 2" },
+    { src: "/videos/business-project-3.mp4", title: "Woodwork project video 3" },
+    { src: "/videos/business-project-4.mp4", title: "Woodwork project video 4" },
+  ];
   return (
     <main className="min-h-screen bg-background text-foreground">
       <HeroPage
@@ -36,6 +42,20 @@ function ProjectsPage() {
       />
       <ContentSection eyebrow="SELECTED SPACES" title="Explore by room and detail">
         <ProjectGallery />
+      </ContentSection>
+      <ContentSection eyebrow="FROM OUR WORKSHOP" title="Watch our work in motion" tone="warm">
+        <p className="mb-6 max-w-2xl text-sm leading-6 text-muted-foreground">Swipe to browse the videos. Tap play to watch with the original audio; use the player controls to adjust sound.</p>
+        <div className="-mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto overscroll-x-contain px-4 pb-5 sm:mx-0 sm:px-0" aria-label="Scrollable project videos">
+          {videos.map((video, index) => (
+            <article key={video.src} className="w-[min(84vw,26rem)] shrink-0 snap-start overflow-hidden border border-border bg-card sm:w-[min(48vw,30rem)] lg:w-[calc((100%-2rem)/3)]">
+              <video className="aspect-video w-full bg-ink object-contain" controls playsInline preload="metadata" aria-label={video.title}>
+                <source src={video.src} type="video/mp4" />
+                Your browser does not support video playback.
+              </video>
+              <p className="px-4 py-3 text-sm font-semibold text-foreground">Project video {index + 1}</p>
+            </article>
+          ))}
+        </div>
       </ContentSection>
       <ContactCta
         title="Have a reference in mind?"

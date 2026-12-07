@@ -303,6 +303,19 @@ function HomePage() {
           </a>
         </section>
 
+        <section className="section-pad bg-warm" aria-labelledby="business-poster-heading">
+          <div className="site-container">
+            <div className="mb-7 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+              <div>
+                <p className="mb-3 text-xs font-bold tracking-[0.2em] text-gold-strong">OUR WORK &amp; SERVICES</p>
+                <h2 id="business-poster-heading" className="font-display text-[clamp(1.75rem,3.2vw,2.625rem)] font-medium leading-tight text-foreground md:text-[2.625rem]">Modern Wood Work &amp; Interior</h2>
+              </div>
+              <a href="/projects" className="inline-flex min-h-11 items-center gap-2 text-sm font-bold text-foreground hover:text-gold-strong">VIEW PROJECT GALLERY <ArrowRight aria-hidden="true" className="size-4" /></a>
+            </div>
+            <img className="mx-auto block h-auto w-full max-w-5xl border border-border shadow-xl" src="/images/business/morden-wood-work-poster.jpeg" alt="Morden Wood Work & Interior business poster featuring interior services, furniture and contact numbers" loading="lazy" />
+          </div>
+        </section>
+
         <section id="quick-enquiry" className="section-pad bg-warm">
           <div className="site-container grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-center lg:gap-16">
             <div className="max-w-xl">
@@ -522,6 +535,35 @@ function HomePage() {
               Representative interior inspiration. Images illustrate design possibilities and are
               not presented as completed client projects.
             </p>
+          </div>
+        </section>
+
+        <section className="section-pad bg-warm" aria-labelledby="home-video-heading">
+          <div className="site-container">
+            <div className="mb-7 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+              <div>
+                <p className="mb-3 text-xs font-bold tracking-[0.2em] text-gold-strong">FROM OUR WORKSHOP</p>
+                <h2 id="home-video-heading" className="font-display text-[clamp(1.75rem,3.2vw,2.625rem)] font-medium leading-tight text-foreground md:text-[2.625rem]">Watch our work in motion</h2>
+                <p className="mt-3 max-w-2xl text-sm leading-6 text-muted-foreground">Swipe to browse our videos. Tap play to watch with the original audio.</p>
+              </div>
+              <a href="/projects" className="inline-flex min-h-11 items-center gap-2 text-sm font-bold text-foreground hover:text-gold-strong">VIEW ALL PROJECTS <ArrowRight aria-hidden="true" className="size-4" /></a>
+            </div>
+            <div className="-mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto overscroll-x-contain px-4 pb-5 sm:mx-0 sm:px-0" aria-label="Scrollable project videos">
+              {[
+                { src: "/videos/business-project-1.mp4", title: "Woodwork project video 1" },
+                { src: "/videos/business-project-2.mp4", title: "Woodwork project video 2" },
+                { src: "/videos/business-project-3.mp4", title: "Woodwork project video 3" },
+                { src: "/videos/business-project-4.mp4", title: "Woodwork project video 4" },
+              ].map((video, index) => (
+                <article key={video.src} className="w-[min(84vw,26rem)] shrink-0 snap-start overflow-hidden border border-border bg-card sm:w-[min(48vw,30rem)] lg:w-[calc((100%-2rem)/3)]">
+                  <video className="aspect-video w-full bg-ink object-contain" controls playsInline preload="metadata" aria-label={video.title}>
+                    <source src={video.src} type="video/mp4" />
+                    Your browser does not support video playback.
+                  </video>
+                  <p className="px-4 py-3 text-sm font-semibold text-foreground">Project video {index + 1}</p>
+                </article>
+              ))}
+            </div>
           </div>
         </section>
 
