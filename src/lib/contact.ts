@@ -1,6 +1,6 @@
 export const BUSINESS_NAME = "Morden Wood Work & Interior";
-export const PRIMARY_PHONE = "7977788951";
-export const SECONDARY_PHONE = "9653128416";
+export const PRIMARY_PHONE = "9653128416";
+export const SECONDARY_PHONE = "7977788951";
 export const WHATSAPP_NUMBER = "917977788951";
 
 export function createWhatsAppUrl(message: string): string {

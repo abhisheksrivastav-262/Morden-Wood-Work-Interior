@@ -50,7 +50,7 @@ function ContactPage() {
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
               <a
-                href="tel:7977788951"
+                href="tel:9653128416"
                 className="inline-flex h-11 items-center gap-2 bg-primary px-5 text-xs font-bold tracking-wide text-primary-foreground"
               >
                 <Phone aria-hidden="true" className="size-4" /> CALL NOW
@@ -70,14 +70,11 @@ function ContactPage() {
               <p className="mb-2 text-xs font-bold tracking-[0.16em] text-gold-strong">
                 CONTACT NUMBERS
               </p>
-              <a className="block text-sm font-semibold hover:text-gold-strong" href="tel:7977788951">
-                7977788951
-              </a>
-              <a
-                className="mt-1.5 block text-sm font-semibold hover:text-gold-strong"
-                href="tel:9653128416"
-              >
+              <a className="block text-sm font-semibold hover:text-gold-strong" href="tel:9653128416">
                 9653128416
+              </a>
+              <a className="mt-1.5 block text-sm font-semibold hover:text-gold-strong" href="tel:7977788951">
+                7977788951
               </a>
             </div>
           </div>

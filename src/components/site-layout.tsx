@@ -48,7 +48,7 @@ export function SiteLayout() {
       </a>
       <div className="fixed inset-x-0 bottom-0 z-[70] grid grid-cols-2 gap-2 border-t border-white/10 bg-ink p-2 sm:hidden">
         <a
-          href="tel:7977788951"
+          href="tel:9653128416"
           className="flex min-h-11 items-center justify-center gap-2 bg-primary text-xs font-bold tracking-wide text-primary-foreground"
         >
           <Phone aria-hidden="true" className="size-4" /> CALL NOW
@@ -94,12 +94,12 @@ function SiteHeader() {
     <header className="sticky top-0 z-50 bg-ink text-background shadow-lg">
       <div className="hidden border-b border-background/10 sm:block">
         <div className="site-container flex h-8 items-center justify-end gap-4 text-xs tracking-[0.08em] text-background/75">
-          <a href="tel:7977788951" className="hover:text-gold">
-            7977788951
-          </a>
-          <span aria-hidden="true">·</span>
           <a href="tel:9653128416" className="hover:text-gold">
             9653128416
+          </a>
+          <span aria-hidden="true">·</span>
+          <a href="tel:7977788951" className="hover:text-gold">
+            7977788951
           </a>
         </div>
       </div>
@@ -178,10 +178,10 @@ function SiteHeader() {
             )}
             <a
               className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-gold"
-              href="tel:7977788951"
+              href="tel:9653128416"
             >
               <Phone aria-hidden="true" className="size-4" />
-              Call 7977788951
+              Call 9653128416
             </a>
           </nav>
         )}
@@ -221,14 +221,11 @@ function SiteFooter() {
         </div>
         <div>
           <p className="mb-4 text-xs font-bold tracking-[0.16em] text-gold">CONTACT</p>
-          <a className="block text-sm text-background/75 hover:text-gold" href="tel:7977788951">
-            7977788951
-          </a>
-          <a
-            className="mt-1.5 block text-sm text-background/75 hover:text-gold"
-            href="tel:9653128416"
-          >
+          <a className="block text-sm text-background/75 hover:text-gold" href="tel:9653128416">
             9653128416
+          </a>
+          <a className="mt-1.5 block text-sm text-background/75 hover:text-gold" href="tel:7977788951">
+            7977788951
           </a>
           <a
             className="mt-3 inline-flex items-center gap-2 text-sm font-semibold text-gold"
@@ -341,7 +338,7 @@ export function ContactCta({
         </div>
         <div className="flex flex-wrap gap-3">
           <a
-            href="tel:7977788951"
+            href="tel:9653128416"
             className="inline-flex min-h-12 items-center justify-center gap-2 bg-primary px-5 text-xs font-bold tracking-wide text-primary-foreground"
           >
             <Phone aria-hidden="true" className="size-4" /> CALL NOW

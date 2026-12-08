@@ -183,7 +183,7 @@ export const Route = createFileRoute("/")({
           "@type": "HomeAndConstructionBusiness",
           name: "Morden Wood Work & Interior",
           alternateName: "Morden Wood Work",
-          telephone: "+917977788951",
+          telephone: "+919653128416",
           aggregateRating: {
             "@type": "AggregateRating",
             ratingValue: "4.9",
@@ -283,7 +283,7 @@ function HomePage() {
                   asChild
                   className="h-12 w-full rounded-none border border-gold/70 bg-transparent px-6 text-xs font-bold tracking-[0.1em] text-gold hover:bg-gold/10 sm:w-auto"
                 >
-                  <a href="tel:7977788951">CALL NOW · 7977788951</a>
+                  <a href="tel:9653128416">CALL NOW · 9653128416</a>
                 </Button>
               </div>
               <div className="mt-7 hidden flex-wrap items-center gap-x-8 gap-y-3 sm:flex border-t border-background/20 pt-5 text-xs tracking-[0.08em] text-background/70">
@@ -338,17 +338,17 @@ function HomePage() {
                       CALL OR WHATSAPP
                     </p>
                     <a
-                      href="tel:7977788951"
-                      className="mt-1 inline-block text-sm font-bold text-foreground hover:text-gold-strong"
-                    >
-                      7977788951
-                    </a>
-                    <span className="mx-2 text-muted-foreground">/</span>
-                    <a
                       href="tel:9653128416"
                       className="mt-1 inline-block text-sm font-bold text-foreground hover:text-gold-strong"
                     >
                       9653128416
+                    </a>
+                    <span className="mx-2 text-muted-foreground">/</span>
+                    <a
+                      href="tel:7977788951"
+                      className="mt-1 inline-block text-sm font-bold text-foreground hover:text-gold-strong"
+                    >
+                      7977788951
                     </a>
                   </div>
                 </div>
@@ -766,7 +766,7 @@ function HomePage() {
                     asChild
                     className="h-11 rounded-none bg-primary px-5 text-xs font-bold tracking-[0.08em] text-primary-foreground hover:bg-primary/90"
                   >
-                    <a href="tel:7977788951">
+                    <a href="tel:9653128416">
                       <Phone aria-hidden="true" /> CALL NOW
                     </a>
                   </Button>
@@ -792,9 +792,9 @@ function HomePage() {
                     </p>
                     <a
                       className="block text-sm font-semibold text-foreground hover:text-gold-strong"
-                      href="tel:7977788951"
+                      href="tel:9653128416"
                     >
-                      7977788951
+                      9653128416
                     </a>
                   </div>
                   <div>
@@ -803,9 +803,9 @@ function HomePage() {
                     </p>
                     <a
                       className="block text-sm font-semibold text-foreground hover:text-gold-strong"
-                      href="tel:9653128416"
+                      href="tel:7977788951"
                     >
-                      9653128416
+                      7977788951
                     </a>
                   </div>
                 </div>
@@ -821,7 +821,7 @@ function HomePage() {
                 </p>
                 <div className="mt-6 flex flex-wrap gap-3">
                   <a
-                    href="tel:7977788951"
+                    href="tel:9653128416"
                     className="inline-flex min-h-12 items-center justify-center gap-2 bg-primary px-5 text-xs font-bold tracking-wide text-primary-foreground"
                   >
                     <Phone aria-hidden="true" className="size-4" /> CALL NOW
